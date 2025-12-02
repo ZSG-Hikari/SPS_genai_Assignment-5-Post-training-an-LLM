@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model checkpoints
+checkpoints/
+*.safetensors
+*.bin
+
+# HF artifacts
+runs/
+output/
+logs/
+
+# OS files
+.DS_Store
+
+# VSCode
+.vscode/

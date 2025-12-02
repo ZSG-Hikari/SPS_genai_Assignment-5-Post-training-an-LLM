@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+api/_init_.py
+api/main.py
+assignment5_llm.egg-info/PKG-INFO
+assignment5_llm.egg-info/SOURCES.txt
+assignment5_llm.egg-info/dependency_links.txt
+assignment5_llm.egg-info/requires.txt
+assignment5_llm.egg-info/top_level.txt
+src/_init_.py
+src/finetune_gpt2.py
+src/inference.py

@@ -1,0 +1,16 @@
+.vscode/
+.venv/
+__pycache__/
+*.pyc
+uv.lock
+datasets/
+*.tar.gz
+*.zip
+
+# Big model caches
+cache/
+huggingface/
+hf_cache/
+
+# Do NOT ignore your fine-tuned model:
+# checkpoints/gpt2-finetuned/
